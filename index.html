@@ -2,29 +2,18 @@
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/x-icon" href="./favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Ví Nóng Cardano (Watch-Only Web)</title>
+    <meta name="referrer" content="no-referrer" />
     <meta name="theme-color" content="#C62828" />
-    <meta name="description" content="Ví Nóng Cardano Watch-Only Client-Side Web App" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-    <script>
-      window.global = window.global || window;
-      if ('serviceWorker' in navigator) {
-        navigator.serviceWorker.addEventListener('controllerchange', function() {
-          if (!window.__swReloaded) {
-            window.__swReloaded = true;
-            window.location.reload();
-          }
-        });
-      }
-    </script>
-    <script type="module" crossorigin src="./assets/index-BeuoqDYD.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DkjaqG_r.css">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://cardano-mainnet.blockfrost-m1.dmtr.host https://cardano-preprod.blockfrost-m1.dmtr.host https://cardano-preview.blockfrost-m1.dmtr.host; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self';"
+    />
+    <title>Ví Nóng Cardano Watch-Only v4.0 (PWA)</title>
+    <script type="module" crossorigin src="./assets/index-Deoo5nLi.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BHUFiQ0j.css">
   <link rel="manifest" href="./manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="./registerSW.js"></script></head>
-  <body class="bg-[#FFF5F5] font-['Inter',sans-serif] text-[#1E293B] antialiased">
+  <body class="bg-[#FFF5F5] text-slate-900 antialiased">
     <div id="root"></div>
   </body>
 </html>
